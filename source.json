@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.15",
+          "buildVersion": "29",
+          "date": "2026-11-27",
+          "localizedDescription": "Page PAC : salon et chambre côte à côte, mode confirmé par la PAC (sinon Renvoyer), horaires des deux pièces ensemble et enregistrés d'un coup, alerte quand la chambre est en Confort sans le salon.",
+          "downloadURL": "https://github.com/maxenceleberpro-hash/mczaleasmart-sidestore/releases/download/v1.15-29/MCZAleaSmart.ipa",
+          "size": 2309064,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.14",
           "buildVersion": "28",
           "date": "2026-11-21",
